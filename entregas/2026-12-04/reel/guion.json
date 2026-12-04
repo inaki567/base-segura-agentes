@@ -1,0 +1,133 @@
+{
+ "voz": "gemini:Finn",
+ "tema": "Bodega en verano: un estudiante de 17 años contratado por vacaciones maneja la grúa horquilla y trepa la estantería. Qué hacer (detener la tarea, bajarlo y asignarle una tarea a nivel de piso, tener al día la autorización escrita, el certificado de alumno regular y la jornada de máximo 8 horas diarias en vacaciones sin horas extra) y lo que dice la norma: Código del Trabajo, arts. 14 y 15, y Decreto N° 1 de 2021 (Mintrab), art. 4, A.7 y A.30",
+ "escenas": [
+  {
+   "voz": "¿Qué pasa si un estudiante de diecisiete años maneja la grúa horquilla en tu bodega?",
+   "texto": "¿17 AÑOS EN LA GRÚA HORQUILLA?",
+   "resalta": [
+    "17 AÑOS"
+   ],
+   "fondo": "oscuro",
+   "personaje": "trabajador",
+   "pose": "alerta",
+   "efecto": "zoom",
+   "sfx": "error",
+   "escenario": "transito (bodega con grúa horquilla, estanterías altas con pallets y cajas, pasillo peatonal verde). Acercamiento al trabajador inseguro: un estudiante de 17 años contratado por vacaciones (polera roja, pantalón negro, sin casco ni EPP) sentado en la grúa horquilla, con cara de duda y preocupación",
+   "pastilla": {
+    "texto": "⚠️ 17 AÑOS + MAQUINARIA PESADA = PROHIBIDO",
+    "tipo": "peligro"
+   }
+  },
+  {
+   "voz": "Lo contrataste para el verano: mueve un pallet y después trepa la estantería.",
+   "texto": "MAQUINARIA Y ALTURA",
+   "resalta": [
+    "ALTURA"
+   ],
+   "fondo": "oscuro",
+   "personaje": "trabajador",
+   "pose": "cae",
+   "efecto": "temblor",
+   "sfx": "alarma",
+   "escenario": "transito en plano general: el estudiante inseguro (polera roja, sin casco) avanza con la grúa horquilla cargando un pallet que se balancea; luego se baja y sube por la estantería a buscar una caja en altura y se tambalea (temblor de cámara suave, sin caída). Al fondo aparece el encargado de bodega, el trabajador seguro (chaleco reflectante azul y casco blanco), con cara de alarma",
+   "pastilla": {
+    "texto": "🚜 MAQUINARIA PESADA Y 🪜 ALTURA",
+    "tipo": "peligro"
+   }
+  },
+  {
+   "voz": "Uno: detén la tarea; para menores de dieciocho está prohibido.",
+   "texto": "1 · DETÉN LA TAREA",
+   "resalta": [
+    "DETÉN"
+   ],
+   "fondo": "oscuro",
+   "personaje": "trabajador",
+   "pose": "senala",
+   "efecto": "zoom",
+   "sfx": "pop",
+   "norma": "Código del Trabajo, art. 15",
+   "escenario": "transito, cambio de plano: el encargado de bodega (seguro) levanta la mano y detiene al estudiante; la grúa horquilla queda detenida con candado y cinta de peligro roja y blanca alrededor",
+   "pastilla": {
+    "texto": "1 · DETÉN LA TAREA",
+    "tipo": "paso"
+   }
+  },
+  {
+   "voz": "Dos: bájalo y asígnale una tarea a nivel de piso, como etiquetar cajas.",
+   "texto": "2 · TAREA A NIVEL DE PISO",
+   "resalta": [
+    "NIVEL DE PISO"
+   ],
+   "fondo": "oscuro",
+   "personaje": "trabajador",
+   "pose": "ok",
+   "efecto": "zoom",
+   "sfx": "pop",
+   "escenario": "transito, plano medio: el encargado (seguro) ayuda al estudiante a bajar de la estantería y lo lleva a una mesa en el pasillo peatonal verde; el estudiante etiqueta y ordena cajas livianas a nivel de piso y sonríe",
+   "pastilla": {
+    "texto": "2 · TAREA A NIVEL DE PISO",
+    "tipo": "paso"
+   }
+  },
+  {
+   "voz": "Tres: ten su autorización escrita y certificado de alumno regular. En vacaciones, máximo ocho horas diarias, sin horas extra.",
+   "texto": "3 · SU CARPETA AL DÍA",
+   "resalta": [
+    "AL DÍA"
+   ],
+   "fondo": "oscuro",
+   "personaje": "trabajador",
+   "pose": "habla",
+   "efecto": "zoom",
+   "sfx": "pop",
+   "norma": "Código del Trabajo, art. 14",
+   "escenario": "transito, cambio de plano: el encargado (seguro) abre una carpeta y aparecen tres pastillas verdes, una por documento; reloj que marca un máximo de 8 horas",
+   "pastilla": {
+    "texto": "3 · SU CARPETA AL DÍA",
+    "tipo": "paso"
+   }
+  },
+  {
+   "voz": "El Decreto uno de dos mil veintiuno, artículo cuatro, califica como peligrosos la altura sobre uno coma ocho metros y maquinaria pesada como grúas y montacargas.",
+   "texto": "LO DICE LA LEY",
+   "resalta": [
+    "LEY"
+   ],
+   "fondo": "oscuro",
+   "personaje": "ninguno",
+   "pose": "habla",
+   "efecto": "ninguno",
+   "sfx": "ding",
+   "norma": "Decreto N° 1 de 2021 (Mintrab), art. 4",
+   "escenario": "bodega ordenada en órbita lenta: la grúa horquilla estacionada y bloqueada, el estudiante trabajando a nivel de piso; la tarjeta blanca de la ley sube desde abajo. La grúa horquilla es solo el ejemplo visual: en la tarjeta va el texto literal del decreto",
+   "tarjeta": {
+    "encabezado": "DECRETO N° 1 DE 2021 · MINTRAB · CHILE",
+    "articulo": "Art. 4 · Trabajos peligrosos",
+    "extracto": "Prohibidos para menores de 18: A.7 \"Trabajos que se desarrollen en alturas superiores a 1,8 metros del nivel de piso.\" A.30 \"Trabajos con maquinaria pesada como grúas, montacarga y otros.\"",
+    "resaltado_amarillo": "maquinaria pesada como grúas, montacarga",
+    "pastilla_chica": "Decreto N° 1/2021 · Mintrab · art. 4, A.7 y A.30"
+   }
+  },
+  {
+   "voz": "¿Contratas personal de temporada? Cada puesto necesita su información de riesgos, desde veinte mil más IVA, referencial. Cotiza en basesegura punto cl.",
+   "texto": "¿CONTRATAS PERSONAL DE TEMPORADA?",
+   "resalta": [
+    "TEMPORADA"
+   ],
+   "fondo": "oscuro",
+   "personaje": "mascota",
+   "pose": "senala",
+   "efecto": "zoom",
+   "sfx": "whoosh",
+   "escenario": "fondo oscuro con la bodega en órbita al fondo, logo de Base Segura al centro",
+   "cta": true,
+   "cierre": {
+    "franja": "IRL desde $20.000 por puesto + IVA (referencial, 1 a 9 trabajadores). Cotiza en basesegura.cl",
+    "debajo": "contacto@basesegura.cl",
+    "fuente": "Fuente: Código del Trabajo (Chile), arts. 14 y 15 · Decreto N° 1 de 2021 (Mintrab), art. 4 · consultado el 04-12-2026"
+   }
+  }
+ ]
+}
