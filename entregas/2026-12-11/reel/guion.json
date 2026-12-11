@@ -1,0 +1,150 @@
+{
+ "voz": "gemini:Finn",
+ "tema": "Fiesta de fin de año organizada por la empresa: un trabajador se sube a una silla con ruedas para colgar adornos y se cae. Qué hacer (atenderlo sin moverlo si hay sospecha de lesión grave, llevarlo a la mutual de la empresa y denunciar de inmediato) y lo que dice la norma: Ley 16.744, arts. 5 y 76, y Compendio de Normas de la Suseso (actividades organizadas por la entidad empleadora, aunque la participación sea voluntaria). Prevención: escalera tipo tijera, nunca una silla",
+ "escenas": [
+  {
+   "voz": "¿Sabías que una lesión en la fiesta de fin de año de tu empresa puede ser accidente del trabajo?",
+   "texto": "¿LESIÓN EN LA FIESTA = ACCIDENTE DEL TRABAJO?",
+   "resalta": [
+    "FIESTA"
+   ],
+   "fondo": "oscuro",
+   "personaje": "trabajador",
+   "pose": "alerta",
+   "efecto": "zoom",
+   "sfx": "whoosh",
+   "escenario": "local (patio o salón del local decorado para la fiesta de fin de año: mesa larga, guirnaldas, parrilla al fondo). Acercamiento al trabajador inseguro (polera roja, pantalón negro, sin EPP) con una guirnalda en la mano y cara de preocupación, mirando una silla con ruedas",
+   "pastilla": {
+    "texto": "🎉 FIESTA ORGANIZADA POR LA EMPRESA",
+    "tipo": "info"
+   }
+  },
+  {
+   "voz": "Imagina: un trabajador se sube a una silla con ruedas para colgar adornos… y se cae.",
+   "texto": "SILLA CON RUEDAS",
+   "resalta": [
+    "RUEDAS"
+   ],
+   "fondo": "oscuro",
+   "personaje": "trabajador",
+   "pose": "cae",
+   "efecto": "temblor",
+   "sfx": "golpe",
+   "escenario": "local en plano general: el trabajador inseguro (polera roja, sin EPP) se sube a la silla con ruedas para colgar la guirnalda; la silla se desliza y él cae al piso tomándose el tobillo (temblor de cámara). Los compañeros se asustan; al fondo, la encargada, trabajadora segura (chaleco reflectante azul y casco blanco), corre hacia él",
+   "pastilla": {
+    "texto": "⚠️ CAÍDA DESDE UNA SILLA CON RUEDAS",
+    "tipo": "peligro"
+   }
+  },
+  {
+   "voz": "Uno: atiéndelo y, si sospechas una lesión grave, no lo muevas.",
+   "texto": "1 · ATIENDE AL TRABAJADOR",
+   "resalta": [
+    "ATIENDE"
+   ],
+   "fondo": "oscuro",
+   "personaje": "trabajador",
+   "pose": "agachado",
+   "efecto": "zoom",
+   "sfx": "pop",
+   "escenario": "local, cambio de plano: aparece arriba la pastilla \"3 COSAS · ⏱ DE INMEDIATO\"; la encargada (segura, chaleco azul y casco blanco) se agacha junto al trabajador lesionado, que sigue en el piso; ella le indica con la mano que no se mueva",
+   "pastilla": {
+    "texto": "1 · ATIENDE AL TRABAJADOR",
+    "tipo": "paso"
+   }
+  },
+  {
+   "voz": "Dos: llévalo a la mutual de tu empresa.",
+   "texto": "2 · A LA MUTUAL DE TU EMPRESA",
+   "resalta": [
+    "MUTUAL"
+   ],
+   "fondo": "oscuro",
+   "personaje": "trabajador",
+   "pose": "senala",
+   "efecto": "zoom",
+   "sfx": "pop",
+   "escenario": "local, cambio de plano: la encargada (segura) ayuda al trabajador a salir apoyado en su hombro hacia la puerta del local; aparece un letrero con una cruz y la palabra MUTUAL",
+   "pastilla": {
+    "texto": "2 · A LA MUTUAL DE TU EMPRESA",
+    "tipo": "paso"
+   }
+  },
+  {
+   "voz": "Tres: denuncia el accidente de inmediato.",
+   "texto": "3 · DENUNCIA DE INMEDIATO",
+   "resalta": [
+    "DE INMEDIATO"
+   ],
+   "fondo": "oscuro",
+   "personaje": "trabajador",
+   "pose": "habla",
+   "efecto": "zoom",
+   "sfx": "pop",
+   "norma": "Ley 16.744, art. 76",
+   "escenario": "local, plano medio: la encargada (segura) en el mostrador con un computador; en pantalla aparece el formulario \"DENUNCIA DE ACCIDENTE (DIAT)\" que se completa solo, con un reloj al lado",
+   "pastilla": {
+    "texto": "3 · DENUNCIA DE INMEDIATO",
+    "tipo": "paso"
+   }
+  },
+  {
+   "voz": "La Ley dieciséis mil setecientos cuarenta y cuatro, artículo cinco, cubre lesiones a causa o con ocasión del trabajo.",
+   "texto": "LO DICE LA LEY",
+   "resalta": [
+    "LEY"
+   ],
+   "fondo": "oscuro",
+   "personaje": "ninguno",
+   "pose": "habla",
+   "efecto": "ninguno",
+   "sfx": "ding",
+   "norma": "Ley 16.744, art. 5",
+   "escenario": "local decorado en órbita lenta, ya sin personas en el piso; la tarjeta blanca de la ley sube desde abajo",
+   "tarjeta": {
+    "encabezado": "LEY 16.744 · CHILE",
+    "articulo": "Art. 5 · Accidente del trabajo",
+    "extracto": "\"Para los efectos de esta ley se entiende por accidente del trabajo toda lesión que una persona sufra a causa o con ocasión del trabajo, y que le produzca incapacidad o muerte.\"",
+    "resaltado_amarillo": "a causa o con ocasión del trabajo",
+    "pastilla_chica": "Ley 16.744 · Chile · art. 5"
+   }
+  },
+  {
+   "voz": "Según la Suseso, si la empresa organizó la actividad, hay cobertura aunque sea voluntaria. Para prevenir, usa escalera, nunca una silla.",
+   "texto": "ESCALERA, NUNCA UNA SILLA",
+   "resalta": [
+    "ESCALERA"
+   ],
+   "fondo": "oscuro",
+   "personaje": "trabajador",
+   "pose": "ok",
+   "efecto": "zoom",
+   "sfx": "pop",
+   "norma": "Compendio de Normas Suseso, Libro III, Título II, Letra A, Cap. II, N° 2",
+   "escenario": "local, cambio de plano: primero una pastilla azul con la regla de la Suseso; luego el trabajador seguro (chaleco reflectante azul y casco blanco) cuelga la guirnalda desde una escalera tipo tijera bien abierta, en piso firme, mientras un compañero la sujeta; la silla con ruedas aparece a un lado con una X roja",
+   "pastilla": {
+    "texto": "✅ ESCALERA TIJERA, NUNCA UNA SILLA",
+    "tipo": "ok"
+   }
+  },
+  {
+   "voz": "¿Tu equipo sabe qué hacer? Capacitación desde veinticinco mil más IVA, referencial. Cotiza en basesegura punto cl.",
+   "texto": "¿TU EQUIPO SABE QUÉ HACER?",
+   "resalta": [
+    "QUÉ HACER"
+   ],
+   "fondo": "oscuro",
+   "personaje": "mascota",
+   "pose": "senala",
+   "efecto": "zoom",
+   "sfx": "whoosh",
+   "escenario": "fondo oscuro con el local decorado en órbita al fondo, logo de Base Segura al centro",
+   "cta": true,
+   "cierre": {
+    "franja": "Capacitación desde $25.000 por sesión + IVA (referencial, 1 a 9 trabajadores). Cotiza en basesegura.cl",
+    "debajo": "contacto@basesegura.cl",
+    "fuente": "Fuente: Ley 16.744 (Chile), arts. 5 y 76 · Compendio de Normas Suseso, Libro III · Dictamen Suseso 11701-2018 · consultado el 11-12-2026"
+   }
+  }
+ ]
+}
