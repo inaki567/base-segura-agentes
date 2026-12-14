@@ -1,0 +1,149 @@
+{
+ "voz": "gemini:Finn",
+ "tema": "Alargador pelado en la obra: un trabajador conecta la betonera a un alargador con el forro roto, uniones con cinta y tirado en el barro. Qué hacer si alguien recibe una descarga (no tocarlo mientras siga en contacto con la corriente, cortar la energía primero, pedir ayuda y llevarlo a la mutualidad o al ISL), cómo prevenir (revisar el cable, reemplazar el alargador dañado, mantenerlo fuera del agua) y lo que dice la norma: DS 594, arts. 37 y 39, y Código del Trabajo, art. 184",
+ "escenas": [
+  {
+   "voz": "¿Qué pasaría si en la obra alguien conecta la betonera a un alargador pelado, en pleno barro?",
+   "texto": "¿ALARGADOR PELADO EN PLENO BARRO?",
+   "resalta": [
+    "PELADO"
+   ],
+   "fondo": "oscuro",
+   "personaje": "trabajador",
+   "pose": "alerta",
+   "efecto": "zoom",
+   "sfx": "whoosh",
+   "escenario": "obra (terreno con barro y charcos, andamios, conos, valla y una betonera al centro). Acercamiento al trabajador inseguro (polera roja, pantalón negro, sin casco ni EPP) con el enchufe de la betonera en una mano y el alargador en la otra, con cara de preocupación",
+   "pastilla": {
+    "texto": "⚡ BETONERA + CABLE PELADO",
+    "tipo": "peligro"
+   }
+  },
+  {
+   "voz": "Cable roto, uniones con cinta y agua en el suelo. Una descarga puede ocurrir en segundos.",
+   "texto": "CABLE PELADO + AGUA",
+   "resalta": [
+    "AGUA"
+   ],
+   "fondo": "oscuro",
+   "personaje": "trabajador",
+   "pose": "alerta",
+   "efecto": "temblor",
+   "sfx": "error",
+   "escenario": "obra en plano general y luego plano detalle del alargador: forro roto, uniones con cinta aislante y el cable tirado dentro de un charco. El trabajador inseguro (polera roja, sin EPP) acerca el enchufe; la escena se corta justo antes del contacto con un destello y temblor de cámara (sin mostrar lesión). Al fondo, el trabajador seguro (chaleco reflectante azul y casco blanco) levanta la mano para detenerlo",
+   "pastilla": {
+    "texto": "⚠️ CABLE PELADO + AGUA = DESCARGA",
+    "tipo": "peligro"
+   }
+  },
+  {
+   "voz": "Si alguien recibe una descarga, uno: no lo toques mientras siga en contacto con la corriente.",
+   "texto": "1 · NO LO TOQUES",
+   "resalta": [
+    "NO"
+   ],
+   "fondo": "oscuro",
+   "personaje": "trabajador",
+   "pose": "senala",
+   "efecto": "zoom",
+   "sfx": "pop",
+   "escenario": "obra, cambio de plano: aparece arriba la pastilla \"3 COSAS · ⏱ DE INMEDIATO\"; el trabajador seguro (chaleco azul y casco blanco) se detiene a distancia del compañero y extiende el brazo para que nadie se acerque; cinta de peligro rojo y blanco alrededor del charco",
+   "pastilla": {
+    "texto": "1 · NO LO TOQUES",
+    "tipo": "paso"
+   }
+  },
+  {
+   "voz": "Dos: corta la energía primero.",
+   "texto": "2 · CORTA LA ENERGÍA",
+   "resalta": [
+    "ENERGÍA"
+   ],
+   "fondo": "oscuro",
+   "personaje": "trabajador",
+   "pose": "ok",
+   "efecto": "zoom",
+   "sfx": "pop",
+   "escenario": "obra, plano medio: el trabajador seguro baja la palanca del tablero eléctrico de la obra; la luz del tablero pasa de verde a apagada y aparece un candado sobre el tablero",
+   "pastilla": {
+    "texto": "2 · CORTA LA ENERGÍA",
+    "tipo": "paso"
+   }
+  },
+  {
+   "voz": "Tres: pide ayuda y llévalo a la mutualidad o al ISL.",
+   "texto": "3 · PIDE AYUDA",
+   "resalta": [
+    "AYUDA"
+   ],
+   "fondo": "oscuro",
+   "personaje": "trabajador",
+   "pose": "habla",
+   "efecto": "zoom",
+   "sfx": "alarma",
+   "escenario": "obra, cambio de plano: el trabajador seguro habla por teléfono pidiendo ayuda (pantalla de teléfono \"Llamando…\" sin número) mientras otro compañero llega corriendo; al fondo un letrero con una cruz y la palabra MUTUALIDAD / ISL",
+   "pastilla": {
+    "texto": "3 · PIDE AYUDA · MUTUALIDAD O ISL",
+    "tipo": "paso"
+   }
+  },
+  {
+   "voz": "Te recomendamos revisar el cable antes de conectar, cambiar el alargador dañado y mantenerlo fuera del agua.",
+   "texto": "REVISA ANTES DE CONECTAR",
+   "resalta": [
+    "REVISA"
+   ],
+   "fondo": "oscuro",
+   "personaje": "trabajador",
+   "pose": "ok",
+   "efecto": "zoom",
+   "sfx": "pop",
+   "norma": "DS 594, art. 37",
+   "escenario": "obra, cambio de plano: el trabajador seguro (chaleco reflectante azul y casco blanco) revisa el cable antes de conectar; el alargador dañado va a un tarro con una X roja y lo reemplaza por uno nuevo, elevado sobre soportes fuera del charco y conectado al tablero de la obra en buen estado; la betonera parte girando",
+   "pastilla": {
+    "texto": "✅ CABLE SANO, ELEVADO Y LEJOS DEL AGUA",
+    "tipo": "ok"
+   }
+  },
+  {
+   "voz": "El decreto quinientos noventa y cuatro, artículo treinta y nueve, pide instalaciones eléctricas protegidas y mantenidas.",
+   "texto": "LO DICE LA LEY",
+   "resalta": [
+    "LEY"
+   ],
+   "fondo": "oscuro",
+   "personaje": "ninguno",
+   "pose": "habla",
+   "efecto": "ninguno",
+   "sfx": "ding",
+   "norma": "DS 594, art. 39",
+   "escenario": "obra en órbita lenta, con la betonera funcionando y el cable nuevo elevado; la tarjeta blanca de la ley sube desde abajo",
+   "tarjeta": {
+    "encabezado": "DS 594 · CHILE",
+    "articulo": "Art. 39 · Instalaciones eléctricas",
+    "extracto": "\"Las instalaciones eléctricas y de gas de los lugares de trabajo deberán ser construidas, instaladas, protegidas y mantenidas de acuerdo a las normas establecidas por la autoridad competente.\"",
+    "resaltado_amarillo": "protegidas y mantenidas",
+    "pastilla_chica": "DS 594 · Chile · art. 39"
+   }
+  },
+  {
+   "voz": "¿Tu matriz incluye el riesgo eléctrico? Desde sesenta y dos mil más IVA, referencial. Cotiza en basesegura punto cl.",
+   "texto": "¿TU MATRIZ INCLUYE EL RIESGO ELÉCTRICO?",
+   "resalta": [
+    "RIESGO ELÉCTRICO"
+   ],
+   "fondo": "oscuro",
+   "personaje": "mascota",
+   "pose": "senala",
+   "efecto": "zoom",
+   "sfx": "whoosh",
+   "escenario": "fondo oscuro con la obra en órbita al fondo, logo de Base Segura al centro",
+   "cta": true,
+   "cierre": {
+    "franja": "Matriz IPER desde $62.000 + IVA (referencial, 1 a 9 trabajadores). Cotiza en basesegura.cl",
+    "debajo": "contacto@basesegura.cl",
+    "fuente": "Fuente: DS 594 (Chile), arts. 37 y 39 (texto publicado por el ISL) · Código del Trabajo, art. 184 (edición DT al 11-12-2026) · consultado el 14-12-2026"
+   }
+  }
+ ]
+}
