@@ -1,0 +1,132 @@
+{
+ "voz": "gemini:Finn",
+ "tema": "Caída de cajas desde la estantería en la bodega: cajas pesadas arriba, mal apiladas, y un trabajador que trepa la estantería para bajarlas. Qué hacer si ocurre (atender al lesionado, derivar a la mutualidad o al ISL y detener la tarea), cómo prevenir (lo pesado abajo, lo liviano arriba, nada que sobresalga y escalera para lo alto, nunca trepar la estantería) y anotar la caída de objetos en la matriz de riesgos. Norma: DS 44, art. 7 (matriz, revisión anual y tras un accidente) y Código del Trabajo, art. 184.",
+ "escenas": [
+  {
+   "voz": "¿Qué pasaría si a uno de tus trabajadores le cae una caja pesada desde la estantería?",
+   "texto": "¿Y SI LE CAE UNA CAJA DESDE ARRIBA?",
+   "resalta": [
+    "CAJA"
+   ],
+   "fondo": "oscuro",
+   "personaje": "trabajador",
+   "pose": "alerta",
+   "efecto": "zoom",
+   "sfx": "whoosh",
+   "escenario": "bodega (estanterías altas llenas de cajas, pallet con cajas, extintor y líneas amarillas en el piso). Acercamiento al trabajador inseguro (polera roja, pantalón negro, sin casco ni EPP) parado bajo la estantería, mirando hacia arriba con cara de preocupación; arriba, cajas grandes que sobresalen del borde",
+   "pastilla": {
+    "texto": "📦 CAJA PESADA ALLÁ ARRIBA",
+    "tipo": "peligro"
+   }
+  },
+  {
+   "voz": "Cajas pesadas arriba, mal apiladas, y alguien trepando para bajarlas. Si una cae, puede herir a cualquiera.",
+   "texto": "CAJAS PESADAS ARRIBA",
+   "resalta": [
+    "ARRIBA"
+   ],
+   "fondo": "oscuro",
+   "personaje": "trabajador",
+   "pose": "alerta",
+   "efecto": "temblor",
+   "sfx": "golpe",
+   "escenario": "bodega en plano general: el trabajador inseguro (polera roja, sin EPP) trepa los niveles de la estantería para alcanzar una caja de arriba; la estantería se tambalea y una caja alta cae y pasa rozando al trabajador seguro (chaleco reflectante azul y casco blanco), que retrocede asustado. Temblor de cámara al caer la caja (sin mostrar lesiones)",
+   "pastilla": {
+    "texto": "⚠️ CAÍDA DE OBJETOS",
+    "tipo": "peligro"
+   }
+  },
+  {
+   "voz": "Uno: atiende al lesionado, llévalo a la mutualidad o al ISL y detén la tarea.",
+   "texto": "1 · ATIENDE Y DETÉN LA TAREA",
+   "resalta": [
+    "ATIENDE"
+   ],
+   "fondo": "oscuro",
+   "personaje": "trabajador",
+   "pose": "habla",
+   "efecto": "zoom",
+   "sfx": "alarma",
+   "escenario": "bodega, cambio de plano: aparece arriba la pastilla \"3 COSAS · ⏱ DE INMEDIATO\"; el trabajador seguro (chaleco azul y casco blanco) ayuda a su compañero y habla por teléfono (pantalla \"Llamando… Mutualidad / ISL\", sin número); cinta de peligro rojo y blanco cierra el pasillo de esa estantería",
+   "pastilla": {
+    "texto": "1 · ATIENDE · MUTUALIDAD O ISL",
+    "tipo": "paso"
+   }
+  },
+  {
+   "voz": "Dos: ordena la estantería. Lo pesado abajo, lo liviano arriba y, para alcanzar lo alto, usa una escalera.",
+   "texto": "2 · PESADO ABAJO",
+   "resalta": [
+    "ABAJO"
+   ],
+   "fondo": "oscuro",
+   "personaje": "trabajador",
+   "pose": "ok",
+   "efecto": "zoom",
+   "sfx": "pop",
+   "escenario": "bodega, plano medio: el trabajador seguro (chaleco azul y casco blanco) baja las cajas pesadas al nivel inferior, deja las livianas arriba sin que sobresalgan del borde y sube por una escalera en buen estado (nunca por la estantería); el pasillo queda libre. El trabajador inseguro observa y asiente",
+   "pastilla": {
+    "texto": "2 · PESADO ABAJO · ESCALERA PARA LO ALTO",
+    "tipo": "paso"
+   }
+  },
+  {
+   "voz": "Tres: registra la caída de objetos en tu matriz de riesgos, con su medida de control.",
+   "texto": "3 · ANÓTALO EN TU MATRIZ",
+   "resalta": [
+    "MATRIZ"
+   ],
+   "fondo": "oscuro",
+   "personaje": "trabajador",
+   "pose": "senala",
+   "efecto": "zoom",
+   "sfx": "pop",
+   "norma": "DS 44, art. 7",
+   "escenario": "bodega, cambio de plano: el jefe (camisa blanca, casco blanco) junto al trabajador seguro revisa una hoja \"MATRIZ DE RIESGOS (IPER)\" con la fila \"Caída de objetos · Bodega\" marcada con un ticket verde; al fondo, la estantería ya ordenada",
+   "pastilla": {
+    "texto": "3 · MATRIZ DE RIESGOS (IPER)",
+    "tipo": "paso"
+   }
+  },
+  {
+   "voz": "El decreto cuarenta y cuatro, artículo siete: la matriz se revisa al menos cada año y tras un accidente.",
+   "texto": "LO DICE LA LEY",
+   "resalta": [
+    "LEY"
+   ],
+   "fondo": "oscuro",
+   "personaje": "ninguno",
+   "pose": "habla",
+   "efecto": "ninguno",
+   "sfx": "ding",
+   "norma": "DS 44, art. 7",
+   "escenario": "bodega en órbita lenta, con la estantería ordenada (lo pesado abajo) y el pasillo libre; la tarjeta blanca de la ley sube desde abajo",
+   "tarjeta": {
+    "encabezado": "DS 44 · CHILE",
+    "articulo": "Art. 7 · Matriz de riesgos",
+    "extracto": "\"La entidad empleadora deberá confeccionar una matriz de identificación de peligros\" … \"revisada al menos anualmente\" y tras un accidente del trabajo.",
+    "resaltado_amarillo": "revisada al menos anualmente",
+    "pastilla_chica": "DS 44 · Chile · art. 7"
+   }
+  },
+  {
+   "voz": "¿Tu matriz incluye la caída de objetos? Desde sesenta y dos mil más IVA, referencial. Cotiza en basesegura punto cl.",
+   "texto": "¿TU MATRIZ INCLUYE LA CAÍDA DE OBJETOS?",
+   "resalta": [
+    "CAÍDA DE OBJETOS"
+   ],
+   "fondo": "oscuro",
+   "personaje": "mascota",
+   "pose": "senala",
+   "efecto": "zoom",
+   "sfx": "whoosh",
+   "escenario": "fondo oscuro con la bodega en órbita al fondo, logo de Base Segura al centro",
+   "cta": true,
+   "cierre": {
+    "franja": "Matriz IPER desde $62.000 + IVA (referencial, 1 a 9 trabajadores). Cotiza en basesegura.cl",
+    "debajo": "contacto@basesegura.cl",
+    "fuente": "Fuente: DS 44 (2024), art. 7 (previsionsocial.gob.cl) · Código del Trabajo, art. 184 · consultado el 16-12-2026"
+   }
+  }
+ ]
+}
